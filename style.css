@@ -1,0 +1,46 @@
+
+body {
+  font-family: times new roman arial;
+  line-height: 1.6;
+}
+
+header, footer {
+  background-color: blue;
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  background-color: blue;
+}
+
+nav ul li {
+  position: relative;
+}
+h3{
+  max-height: 50px;
+  line-height: 10px;
+}
+nav ul li a {
+  display: block;
+  padding: 0px 10px;
+  color: white;
+  text-decoration: none;
+}
+
+nav ul li a:hover {
+  background-color: #666;
+}
+
+main {
+  padding: 2rem;
+  min-height: 70vh;
+}
+
+footer {
+  margin-top: auto;
+}
